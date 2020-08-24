@@ -4,7 +4,7 @@ The COVID pandemic has made various things a ‘new normal’ to us like using o
 
 The pandemic has made digital transformation the keyword of the time across every domain and geography. We need to be ready with the right kind of skill and mindset to adept this change and use it to our benefit.
 
-**Transformation from Phygital to Digital **
+**Transformation from Phygital to Digital**
 
 A transformation is a result of multiple transitions and every company is eyeing on these transitions to sustain their business and move ahead in the curve. Companies who did not considered large scale digitization are now even planning to adopt the system just to thrive in the business. Even education industry which relied mostly on classroom teaching is adopting virtual system to impart teaching and training and reach out to the students.
 
